@@ -1,0 +1,6 @@
+{
+  "name": "محمد بن عبدون | Muhammad Wissam Bin Abdoun",
+  "description": "الموقع الشخصي الرسمي لمحمد وسام بن عبدون (MO_AB) — مرحباً بك في عالمي الخاص.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
